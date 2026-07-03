@@ -1,2 +1,2 @@
 # myfirstRepo
-repository no 1
+repository no 
